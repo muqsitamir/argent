@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+*.safetensors
+*.pt
+*.npy
+*.nii
+*.nii.gz
+*.mgz
+/data/*
+!/data/abide_splits.csv
+!/data/abide_excluded.csv
+/runs/
+/outputs/

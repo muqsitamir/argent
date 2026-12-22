@@ -1,0 +1,10 @@
+torch>=2.5
+monai==1.5.1
+einops
+numpy<3
+scipy
+pandas
+nibabel
+safetensors
+huggingface_hub
+SimpleITK  # evaluation/travelling.py only
